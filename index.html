@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Cursor Test - 静态页面</title>
+    <meta
+      name="description"
+      content="一个简单、现代的静态页面示例：响应式布局、渐变背景与卡片组件。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-text">Cursor Test</span>
+        </a>
+
+        <nav class="nav" aria-label="主导航">
+          <a href="#features">功能</a>
+          <a href="#about">关于</a>
+          <a class="button button--ghost" href="#contact">联系</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">简单 · 现代 · 可扩展</p>
+            <h1>一个干净的静态页面模板</h1>
+            <p class="lead">
+              适合用于快速搭建项目落地页：响应式、深浅色自适应、轻量级交互。
+            </p>
+            <div class="hero-cta">
+              <a class="button" href="#features">查看功能</a>
+              <a class="button button--ghost" href="#about">了解更多</a>
+            </div>
+            <div class="meta">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">Vanilla JS</span>
+            </div>
+          </div>
+
+          <div class="hero-card" role="presentation" aria-hidden="true">
+            <div class="card">
+              <div class="card-top">
+                <div class="dot dot--red"></div>
+                <div class="dot dot--yellow"></div>
+                <div class="dot dot--green"></div>
+              </div>
+              <div class="card-body">
+                <p class="code-line"><span class="muted">$</span> npm run build</p>
+                <p class="code-line"><span class="muted">✔</span> done in 1.2s</p>
+                <p class="code-line"><span class="muted">→</span> deploy ready</p>
+              </div>
+            </div>
+            <div class="glow"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>功能亮点</h2>
+            <p class="subhead">以“够用”为原则，保留未来扩展空间。</p>
+          </div>
+
+          <div class="grid">
+            <article class="feature">
+              <h3>响应式布局</h3>
+              <p>在手机、平板、桌面端都保持舒服的阅读体验。</p>
+            </article>
+            <article class="feature">
+              <h3>深浅色自适应</h3>
+              <p>跟随系统主题切换，配色对比度更友好。</p>
+            </article>
+            <article class="feature">
+              <h3>轻量交互</h3>
+              <p>平滑滚动与按钮反馈，零依赖、加载更快。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section--alt">
+        <div class="container about">
+          <div>
+            <h2>关于这个仓库</h2>
+            <p class="subhead">
+              这个页面用于演示一次最小可用的 GitHub 提交：创建页面、提交并推送。
+            </p>
+            <ul class="list">
+              <li>结构清晰：一个 HTML + 一个 CSS + 少量 JS。</li>
+              <li>默认可直接用 GitHub Pages 托管。</li>
+              <li>后续可替换内容，接入构建工具也很方便。</li>
+            </ul>
+          </div>
+
+          <div class="callout">
+            <h3>快速开始</h3>
+            <ol class="steps">
+              <li>打开 `index.html` 预览页面</li>
+              <li>按需修改标题与内容</li>
+              <li>提交并推送到 GitHub</li>
+            </ol>
+            <a class="button button--small" href="#contact">我知道了</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container contact">
+          <h2>联系</h2>
+          <p class="subhead">这里放你的邮箱或其它联系方式。</p>
+          <div class="contact-row">
+            <a class="button" href="mailto:hello@example.com">hello@example.com</a>
+            <button class="button button--ghost" type="button" id="copyEmailBtn">
+              复制邮箱
+            </button>
+          </div>
+          <p class="tiny muted" id="copyHint" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> Cursor Test</span>
+        <a href="#main">回到顶部</a>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
